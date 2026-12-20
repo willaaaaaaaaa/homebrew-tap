@@ -10,6 +10,8 @@ Install TunnelBar (macOS 14.0+, Universal binary):
 brew install --cask willaaaaaaaaa/tap/tunnelbar
 ```
 
+If Homebrew 7+ asks to trust this third-party tap first, run `brew trust --cask willaaaaaaaaa/tap/tunnelbar` (or `brew trust willaaaaaaaaa/tap`) and retry.
+
 Upgrade to the latest release:
 
 ```sh

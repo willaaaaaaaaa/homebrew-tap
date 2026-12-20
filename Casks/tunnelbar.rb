@@ -7,7 +7,7 @@ cask "tunnelbar" do
   desc "Native macOS menu bar manager for SSH local port-forwarding tunnels"
   homepage "https://github.com/willaaaaaaaaa/TunnelBar"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "TunnelBar.app"
 
