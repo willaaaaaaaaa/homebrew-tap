@@ -19,3 +19,21 @@ brew upgrade --cask willaaaaaaaaa/tap/tunnelbar
 ```
 
 Source and releases: [willaaaaaaaaa/TunnelBar](https://github.com/willaaaaaaaaa/TunnelBar)
+
+## TandemDiff
+
+Install TandemDiff (macOS 14.0+, Universal binary):
+
+```sh
+brew install --cask willaaaaaaaaa/tap/tandemdiff
+```
+
+If Homebrew 7+ asks to trust this third-party tap first, run `brew trust --cask willaaaaaaaaa/tap/tandemdiff` (or `brew trust willaaaaaaaaa/tap`) and retry.
+
+Upgrade to the latest release:
+
+```sh
+brew upgrade --cask willaaaaaaaaa/tap/tandemdiff
+```
+
+Source and releases: [willaaaaaaaaa/TandemDiff](https://github.com/willaaaaaaaaa/TandemDiff)
