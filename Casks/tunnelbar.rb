@@ -1,6 +1,6 @@
 cask "tunnelbar" do
-  version "1.1.0"
-  sha256 "8d08ae9d3c447f54985506e8b746d348131ff84b5d8eb357520457d92a467e8f"
+  version "1.1.1"
+  sha256 "2ad55cc36c54fe5edc79510f889d3dec18fa9fb3aa2ac0088dc5867d6bb86268"
 
   url "https://github.com/willaaaaaaaaa/TunnelBar/releases/download/v#{version}/TunnelBar-#{version}-universal-macos.zip"
   name "TunnelBar"
