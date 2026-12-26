@@ -1,6 +1,6 @@
 cask "tunnelbar" do
-  version "1.0.0"
-  sha256 "63b2d2af478d9e47220b2f906eb6803d81bcb25451bfc8d2511f288aaf993bc8"
+  version "1.1.0"
+  sha256 "8d08ae9d3c447f54985506e8b746d348131ff84b5d8eb357520457d92a467e8f"
 
   url "https://github.com/willaaaaaaaaa/TunnelBar/releases/download/v#{version}/TunnelBar-#{version}-universal-macos.zip"
   name "TunnelBar"
@@ -10,6 +10,7 @@ cask "tunnelbar" do
   depends_on macos: :sonoma
 
   app "TunnelBar.app"
+  binary "#{appdir}/TunnelBar.app/Contents/MacOS/TunnelBar", target: "tunnelbar"
 
   zap trash: [
     "~/.tunnelbar",
